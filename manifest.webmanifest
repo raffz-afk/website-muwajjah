@@ -1,0 +1,17 @@
+
+{
+  "name": "Absensi Wajah Musyrif",
+  "short_name": "Absensi Musyrif",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#052e1b",
+  "theme_color": "#052e1b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
